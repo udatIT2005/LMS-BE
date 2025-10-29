@@ -1,0 +1,16 @@
+1. Indexes là gì ? 
+- trong Node.js với mongoDB + mongoose là cơ chế tối ưu hóa truy vấn query trong cơ sở dữ liệu 
+MongoDB giúp tăng tốc độ tìm kiếm lọc sắp xếp 
+2.
+
+
+
+
+
+Note : + Class : Lớp 
+       + Session : buổi học 
+       + Major : chuyên ngành 
+       + attendance : điểm danh 
+       + subject : môn học 
+       + auth : phân quyền 
+       + user : người dùng 
