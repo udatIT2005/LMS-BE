@@ -1,0 +1,31 @@
+{
+  "name": "node-js",
+  "version": "1.0.0",
+  "description": "nodejs ",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"nodemon --experimental-specifier-resolution=node index.js\" \"npm run swagger\"",
+    "swagger": "node --experimental-specifier-resolution=node src/common/configs/swagger-setup.js"
+  },
+  "keywords": [
+    "nodejs"
+  ],
+  "author": "dat",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "fs": "^0.0.1-security",
+    "nodemon": "^3.1.10",
+    "swagger-autogen": "^2.23.7",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
