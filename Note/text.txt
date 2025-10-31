@@ -14,3 +14,5 @@ Note : + Class : Lớp
        + subject : môn học 
        + auth : phân quyền 
        + user : người dùng 
+3. Nhiệm vụ của controller  đón nhận request
+4. Nhiệm vụ của service : làm việc với database thì để ở service
